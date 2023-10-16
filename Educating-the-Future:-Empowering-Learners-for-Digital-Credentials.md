@@ -18,7 +18,7 @@ These qualifications transcend geographic boundaries. Learners instantaneously r
 
 5. **Verification Efficiency:**
 
-Verifying conventional credentials can be a time-consuming procedure for [Eduycational Institutes](https://www.truscholar.io/blockchain-digital-credentials-transform-education/) and companies. Digital credentials streamline this process, making it possible to quickly and effectively confirm a learner's credentials.
+Verifying conventional credentials can be a time-consuming procedure for [Educational Institutes](https://www.truscholar.io/blockchain-digital-credentials-transform-education/) and companies. Digital credentials streamline this process, making it possible to quickly and effectively confirm a learner's credentials.
 
 6. **Data-Driven Insights:**
 
